@@ -1,0 +1,723 @@
+/************************************************* تنسيقات علي الصفحة ككل *************************************************************/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/*********************************************** start Variables ***********************************************************/
+:root {
+    --main-color: #ff6600;
+    --second-color: #a8a8a8;
+}
+
+/*********************************************** end Variables ************************************************************/
+
+/*********************************************** start Navbar *************************************************************/
+nav {
+    width: 70%;
+    margin: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0D1128;
+}
+
+nav .up {
+    padding: 30px 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .up .details {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .up .details .detail {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav button {
+    background: var(--main-color);
+    color: #fff;
+    outline: none;
+    border: 2px solid var(--main-color);
+    padding: 10px;
+    transition: ease 0.5s;
+    width: 130px;
+    height: 50px;
+    font-size: 18px;
+}
+
+nav button:hover {
+    background-color: #fff;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    cursor: pointer;
+}
+
+nav .down {
+    padding: 10px;
+    background: #0D1128;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .down .list ul {
+    list-style-type: none;
+    display: flex;
+    margin-left: 20px;
+    line-height: 50px;
+}
+
+nav .down .list a {
+    text-decoration: none;
+    display: flex;
+    color: #fff;
+    margin-right: 20px;
+}
+
+#detail {
+    display: flex;
+}
+
+#detail i {
+    color: var(--main-color);
+    margin: 10px;
+}
+
+#detail p {
+    color: var(--second-color);
+    margin-top: 5px;
+}
+
+nav .down .list ul li:first-child a {
+    color: var(--main-color);
+    transition: ease 0.5s;
+}
+
+nav .down .list ul li:first-child a:hover {
+    color: #fff;
+    cursor: pointer;
+}
+
+nav .down input {
+    background-color: #0D1128;
+    color: var(--second-color);
+    padding: 10px;
+    border: 2px solid var(--second-color);
+    border-radius: 50px;
+    font-size: 25px;
+    outline: none;
+}
+
+nav .search {
+    position: relative;
+}
+
+nav .search i {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 20px;
+    color: var(--second-color);
+}
+
+/*********************************************** end Navbar *************************************************************/
+
+/*********************************************** start main *************************************************************/
+main {
+    background-image: url(../Media/Images/غلاف.jpg);
+    min-height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: #fff;
+}
+
+main .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #ff66004b;
+    padding: 100px 400px;
+    font-size: 20px;
+}
+
+main .overlay p {
+    margin: 50px 0;
+}
+
+main a {
+    text-decoration: none;
+    background-color: var(--main-color);
+    color: #fff;
+    border: 2px solid var(--main-color);
+    padding: 10px 25px;
+    border-radius: 20px;
+    transition: ease 0.5s;
+}
+
+main a:hover {
+    background-color: transparent;
+    border: 2px solid #fff;
+}
+
+
+/*********************************************** end main *************************************************************/
+
+/*********************************************** start cards section *************************************************************/
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cards .card {
+    width: 25%;
+    color: #fff;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.card:nth-child(odd) {
+    background-color: #0D1128;
+}
+
+.card:nth-child(even) {
+    background-color: var(--main-color);
+}
+
+.cards i {
+    font-size: 35px;
+}
+
+.cards p {
+    color: var(--second-color);
+}
+
+.card h2 {
+    margin: 20px 0;
+}
+
+/*********************************************** end cards section *************************************************************/
+
+/*********************************************** start offer section *************************************************************/
+.offer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0px 150px;
+}
+
+.offer .image img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.offer .text {
+    padding: 50px;
+}
+
+.offer .titel p {
+    margin: 20px 0;
+    color: var(--second-color);
+}
+
+.offer .text .items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.offer .text .items .item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.offer i {
+    margin-top: 40px;
+    background-color: var(--main-color);
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    font-size: 40px;
+    display: block;
+    color: #fff;
+    border-radius: 50%;
+}
+
+.offer .item p {
+    color: var(--second-color);
+    padding: 10px 0;
+}
+
+/*********************************************** end offer section *************************************************************/
+
+/*********************************************** start fixed-background section *************************************************************/
+.fixedBackground {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../Media/Images/fixedBackground.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.fixedBackground .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #1a0c0255;
+    display: flex;
+    gap: 30px;
+    padding: 150px 15px;
+    color: #fff;
+}
+
+.fixedBackground video {
+    width: 650px;
+    height: 350px;
+    border: 5px solid #fff;
+    border-radius: 20px;
+}
+
+.fixedBackground h1 {
+    font-size: 60px;
+}
+
+.fixedBackground p {
+    font-size: 18px;
+    padding: 20px 0;
+}
+
+/*********************************************** end fixed-background section *************************************************************/
+
+/*********************************************** start teachers section *************************************************************/
+.teachers {
+    text-align: center;
+    padding: 50px;
+}
+
+.teachers .teacher div {
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 1px 1px 25px 2px #cfcfcf;
+    padding: 20px;
+    width: 20%;
+    transition: ease 0.5s;
+    overflow: hidden;
+
+}
+
+.teacher div:hover {
+    box-shadow: none;
+}
+
+.teacher div:hover img {
+    transform: scale(1.2);
+}
+
+.teachers p {
+    color: var(--second-color);
+    margin: 10px 0;
+}
+
+.teachers .teacher {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.teachers .teacher img {
+    width: 100%;
+    border-radius: 20px 20px 0 0px;
+    transition: ease 0.5s;
+}
+
+.teachers h3 {
+    margin: 50px 0 0 0;
+    color: var(--main-color);
+}
+
+
+/*********************************************** end teachers section *************************************************************/
+
+/*********************************************** start opinion section *************************************************************/
+.opinion {
+    text-align: center;
+    position: relative;
+}
+
+.opinion p {
+    color: var(--second-color);
+    padding: 20px 0;
+}
+
+.opinion .opin {
+    display: flex;
+    padding: 100px 200px;
+}
+
+.opinion .opin img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+
+.opin h3 {
+    color: var(--main-color);
+}
+
+.opin::after {
+    content: "<";
+    position: absolute;
+    color: var(--main-color);
+    font-size: 30px;
+    top: 300px;
+    left: 100px;
+}
+
+.opin::before {
+    content: ">";
+    position: absolute;
+    color: var(--main-color);
+    font-size: 30px;
+    top: 300px;
+    right: 100px;
+}
+
+
+/*********************************************** end opinion section *************************************************************/
+
+/*********************************************** start gallarey section *************************************************************/
+.gallary {
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.gallary img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.gallary div {
+    transition: ease 0.5s;
+    position: relative;
+    transition: ease 1s;
+    overflow: hidden;
+
+}
+
+.gallary .overlay {
+    bottom: -345px;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background-color: #ff66007d;
+    position: absolute;
+}
+
+.gallary div:hover .overlay {
+    cursor: pointer;
+    bottom: 5px;
+}
+
+.gallary i {
+    color: #fff;
+    font-size: 50px;
+    margin-top: 180px;
+}
+
+/*********************************************** end gallarey section *************************************************************/
+
+/*********************************************** start form section *************************************************************/
+.form {
+    background-image: url(../Media/Images/form.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    text-align: center;
+}
+
+.form h1 {
+    font-size: 46px;
+}
+
+.form .overlay {
+    background-color: #ff66008b;
+    width: 100%;
+    height: 100%;
+    padding: 100px 0;
+    color: #fff;
+}
+
+.form .overlay p {
+    margin: 30px 0;
+}
+
+.form input {
+    padding: 10px 50px;
+    margin: 10px;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid var(--second-color);
+    background-color: #ffffff64;
+    color: #fff;
+    font-size: 26px;
+    border-radius: 10px 10px 0 0;
+}
+
+textarea {
+    border: 2px solid #fff;
+    width: 600px;
+    height: 200px;
+    padding: 20px;
+}
+
+.form a {
+    text-decoration: none;
+    color: var(--main-color);
+    font-size: 25px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    transition: ease 0.5s;
+    display: block;
+    width: 250px;
+    margin: auto;
+    border: 2px solid #fff;
+    margin-top: 10px;
+}
+
+.form a:hover {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+
+/*********************************************** end form section *************************************************************/
+
+/*********************************************** start footer section *************************************************************/
+footer {
+    padding: 20px;
+    background-color: #0D1128;
+    color: #fff;
+    text-align: center;
+}
+
+footer span {
+    color: var(--main-color);
+}
+
+/*********************************************** end footer section *************************************************************/
+
+/*********************************************** start Media Quary section *************************************************************/
+@media (max-width:1080px) {
+    .teachers .teacher div {
+        width: 40%;
+    }
+}
+
+@media (max-width:992px) {
+    nav .up {
+        flex-wrap: wrap;
+    }
+
+    nav .down {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav .search {
+        margin-top: 20px;
+    }
+
+    main .overlay {
+        padding: 100px;
+    }
+
+    .offer {
+        padding: 0px 50px;
+    }
+
+    .offer .items {
+        display: block;
+    }
+
+    .fixedBackground .overlay {
+        flex-wrap: wrap;
+    }
+
+    .opinion .opin img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .opinion .opin {
+        padding: 100px;
+    }
+
+    .gallary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+@media (max-width:786px) {
+    .offer {
+        grid-template-columns: 1fr;
+    }
+
+    .offer .image {
+        display: none
+    }
+
+    .offer .text .items {
+        grid-template-columns: 400px;
+
+    }
+
+    .fixedBackground video {
+        width: 450px;
+        height: 250px;
+    }
+
+    .teachers .teacher div {
+        width: 80%;
+    }
+
+    textarea {
+        width: 200px;
+        height: 100px;
+    }
+}
+
+@media (max-width:687px) {
+    nav .details {
+        margin: 20px 0;
+    }
+}
+
+@media (max-width:600px) {
+
+    .cards .card {
+        width: 100%;
+    }
+
+    .offer .text .items {
+        grid-template-columns: 300px;
+    }
+
+    .offer {
+        padding: 0px;
+    }
+
+    .fixedBackground video {
+        width: 250px;
+        height: 150px;
+    }
+
+    .fixedBackground .overlay {
+        padding: 100px 10px;
+    }
+
+    .opinion .opin {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width:520px) {
+    nav {
+        width: 100%;
+    }
+
+    nav .up {
+        padding: 10px 50px;
+    }
+
+    .offer .text {
+        padding: 20px;
+    }
+
+    .offer .text .items .item {
+        gap: 0px;
+    }
+
+    .fixedBackground video {
+        width: 250px;
+        height: 200px;
+    }
+}
+
+@media (max-width:480px) {
+
+    nav .detail {
+        flex-wrap: wrap;
+    }
+
+    nav .down .list a {
+        margin-right: 7px;
+    }
+
+    main .overlay {
+        padding: 50px;
+    }
+
+    .offer .text .items {
+        grid-template-columns: 180px;
+    }
+
+    .offer i {
+        margin-top: 50px;
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 15px;
+    }
+
+    .teachers {
+        padding: 5px;
+    }
+
+    .gallary {
+        grid-template-columns: 1fr;
+    }
+
+    .form input {
+        padding: 10px;
+    }
+
+    .form a {
+        width: 100px;
+    }
+
+    .form .overlay {
+        padding: 50px 0;
+    }
+}
+
+
+/*********************************************** end Media Quary section *************************************************************/
